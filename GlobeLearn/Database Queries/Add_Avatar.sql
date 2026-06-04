@@ -1,0 +1,2 @@
+﻿ALTER TABLE Users
+ADD AvatarPath VARCHAR(255) NULL;

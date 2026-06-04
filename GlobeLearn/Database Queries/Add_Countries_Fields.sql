@@ -1,0 +1,3 @@
+﻿ALTER TABLE Countries ADD Capital VARCHAR(100) NULL;
+ALTER TABLE Countries ADD FamousAttraction VARCHAR(255) NULL;
+ALTER TABLE Countries ADD GreetingStyle VARCHAR(255) NULL;

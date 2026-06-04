@@ -1,0 +1,516 @@
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\GlobeLearn.dll.config
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\GlobeLearn.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\GlobeLearn.pdb
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\csc.exe
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\csc.exe.config
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\csc.rsp
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\csi.exe
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\csi.exe.config
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\csi.rsp
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Console.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\vbc.exe
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\vbc.rsp
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\System.Web.Optimization.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\WebGrease.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\System.Web.Optimization.xml
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\Users\Nikita\Desktop\VS Projects\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Desktop\GlobeLearn\bin\GlobeLearn.dll.config
+C:\Users\User\Desktop\GlobeLearn\bin\GlobeLearn.dll
+C:\Users\User\Desktop\GlobeLearn\bin\GlobeLearn.pdb
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\csc.exe
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\csc.exe.config
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\csc.rsp
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\csi.exe
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\csi.exe.config
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\csi.rsp
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Console.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\vbc.rsp
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\User\Desktop\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\GlobeLearn\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\GlobeLearn\bin\WebGrease.dll
+C:\Users\User\Desktop\GlobeLearn\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\User\Desktop\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\Users\User\Desktop\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\Users\User\Desktop\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Desktop\GlobeLearn\obj\Debug\GlobeLearn.csproj.AssemblyReference.cache
+C:\Desktop\WAPP022026\GlobeLearn\bin\GlobeLearn.dll.config
+C:\Desktop\WAPP022026\GlobeLearn\bin\GlobeLearn.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\GlobeLearn.pdb
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\csc.exe
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\csc.exe.config
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\csc.rsp
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\csi.exe
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\csi.exe.config
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\csi.rsp
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Console.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\vbc.exe
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\vbc.rsp
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\Desktop\WAPP022026\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\Desktop\WAPP022026\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\System.Web.Optimization.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\WebGrease.dll
+C:\Desktop\WAPP022026\GlobeLearn\bin\System.Web.Optimization.xml
+C:\Desktop\WAPP022026\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\Desktop\WAPP022026\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Desktop\WAPP022026\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Desktop\WAPP022026\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\Desktop\WAPP022026\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\Desktop\WAPP022026\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\Desktop\WAPP022026\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\GlobeLearn.dll.config
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\GlobeLearn.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\csc.exe
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\csc.exe.config
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\csc.rsp
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\csi.exe
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\csi.exe.config
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\csi.rsp
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Console.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\vbc.exe
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\vbc.rsp
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\System.Web.Optimization.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\WebGrease.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\System.Web.Optimization.xml
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\obj\Debug\GlobeLearn.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\Users\User\Downloads\GlobeLearn\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearn\bin\GlobeLearn.dll.config
+C:\Users\User\Downloads\GlobeLearn\bin\GlobeLearn.dll
+C:\Users\User\Downloads\GlobeLearn\bin\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\csc.exe
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\csc.exe.config
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\csc.rsp
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\csi.exe
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\csi.exe.config
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\csi.rsp
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Console.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\vbc.exe
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\vbc.rsp
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Downloads\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Downloads\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\Users\User\Downloads\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\User\Downloads\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Downloads\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\Users\User\Downloads\GlobeLearn\bin\System.Web.Optimization.dll
+C:\Users\User\Downloads\GlobeLearn\bin\WebGrease.dll
+C:\Users\User\Downloads\GlobeLearn\bin\System.Web.Optimization.xml
+C:\Users\User\Downloads\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\Users\User\Downloads\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\User\Downloads\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Downloads\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\Users\User\Downloads\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\Users\User\Downloads\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearn\obj\Debug\GlobeLearn.csproj.AssemblyReference.cache
+C:\GlobeLearn\bin\GlobeLearn.dll.config
+C:\GlobeLearn\bin\GlobeLearn.dll
+C:\GlobeLearn\bin\GlobeLearn.pdb
+C:\GlobeLearn\bin\roslyn\csc.exe
+C:\GlobeLearn\bin\roslyn\csc.exe.config
+C:\GlobeLearn\bin\roslyn\csc.rsp
+C:\GlobeLearn\bin\roslyn\csi.exe
+C:\GlobeLearn\bin\roslyn\csi.exe.config
+C:\GlobeLearn\bin\roslyn\csi.rsp
+C:\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\GlobeLearn\bin\roslyn\System.Console.dll
+C:\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\GlobeLearn\bin\roslyn\vbc.exe
+C:\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\GlobeLearn\bin\roslyn\vbc.rsp
+C:\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\GlobeLearn\bin\System.Web.Optimization.dll
+C:\GlobeLearn\bin\WebGrease.dll
+C:\GlobeLearn\bin\System.Web.Optimization.xml
+C:\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\GlobeLearn\obj\Debug\GlobeLearn.csproj.AssemblyReference.cache
+C:\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\GlobeLearn.dll.config
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\GlobeLearn.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\csc.exe
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\csc.exe.config
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\csc.rsp
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\csi.exe
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\csi.exe.config
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\csi.rsp
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.AppContext.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Console.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.IO.Compression.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Net.Http.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Net.Sockets.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.ValueTuple.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Xml.XPath.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\vbc.exe
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\vbc.exe.config
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\vbc.rsp
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Antlr3.Runtime.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Newtonsoft.Json.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\System.Web.Optimization.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\WebGrease.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\System.Web.Optimization.xml
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Newtonsoft.Json.xml
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Antlr3.Runtime.pdb
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\obj\Debug\GlobeLearn.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\obj\Debug\GlobeLearn.csproj.CopyComplete
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\obj\Debug\GlobeLearn.dll
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\obj\Debug\GlobeLearn.pdb
+C:\Users\User\Downloads\GlobeLearnnn\GlobeLearn\obj\Debug\GlobeLearn.csproj.AssemblyReference.cache
